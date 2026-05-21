@@ -1,0 +1,41 @@
+{
+  "heading": "G10Direct and Indirect Speech(Writing)",
+  "topics": [
+    {
+      "heading": "Direct and Indirect Speech(Writing)",
+      "questions": [
+        {
+          "questionNo": 1,
+          "type": "short",
+          "question": "Create a sentence with the word “Susurrant”, meaning - Whispering, murmuring, or producing a soft rustling sound.",
+          "text_area": "",
+          "answer": ["The susurrant breeze moved gently through the tall grass."]
+        },
+        {
+          "questionNo": 2,
+          "type": "short",
+          "question": "Create a sentence with the word “Contumacy”, meaning - Stubborn resistance to authority; willful disobedience or defiance.",
+          "text_area": "",
+          "answer": ["His contumacy in refusing to follow the school rules led to suspension."]
+        },
+        {
+          "questionNo": 3,
+          "type": "short",
+          "question": "Create a sentence with the word “Anatomised”, meaning - Examined minutely, dissected, or analysed in detail.",
+          "text_area": "",
+          "answer": ["The teacher anatomised the poem step by step, analysing each line in detail."]
+        },
+        {
+          "questionNo": 5,
+          "type": "long",
+          "question": "<b>Write as if ‘talking’ to a friend.</b><br>Describe your favorite movie to your friend.<br>Try and use both direct and indirect speech sentences in the writing. <br>Word 200-300",
+
+          "text_area": "",
+          "answer": [""]
+        }
+
+
+      ]
+    }
+  ]
+}
